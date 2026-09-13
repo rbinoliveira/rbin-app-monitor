@@ -40,6 +40,17 @@ rbin-app-monitor configure
 O workflow roda `workflow_dispatch`, usa uma URL remota quando configurada ou sobe
 a aplicação no CI, espera a URL responder e executa Cypress em modo headless.
 
+## O que aparece no workflow
+
+O `run-cypress-headless.mjs` roda o Cypress pela Module API (`cypress.run()`), com o
+reporter padrão. No log do passo `Run Cypress` cada spec e cada teste aparecem enquanto
+rodam, com a tabela final do Cypress. Além disso:
+
+- a página do run ganha um resumo com uma tabela por spec e o erro de cada falha
+- cada teste que falhou vira uma anotação `error` no topo do run
+- `output.json` é montado a partir do resultado do Cypress, sem reporter JSON
+- `output.raw.json` guarda o resultado por spec e por teste, sem o `config` (que traz o env)
+
 ## URL monitorada
 
 Para rodar contra uma URL publicada, configure a variável do repositório no GitHub:

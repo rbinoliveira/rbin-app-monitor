@@ -1,6 +1,6 @@
 {
   "name": "rbin-app-monitor",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "CLI para configurar projetos compatíveis com o RBIN App Monitor.",
   "license": "MIT",
   "author": "Rubens Oliveira",
@@ -10,6 +10,7 @@
   },
   "files": [
     "bin",
+    "templates",
     "README.md",
     "LICENSE"
   ],
