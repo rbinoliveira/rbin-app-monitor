@@ -113,6 +113,5 @@ build/
 
 .claude/
 .cursor/
-.task-flow/
 CLAUDE.md
 AGENTS.md
